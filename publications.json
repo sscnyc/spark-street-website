@@ -1,5 +1,16 @@
 [
   {
+    "slug": "reimagining-global-health-architecture-primer",
+    "category": "report",
+    "title": "Initiatives on Reimagining Global Health Architecture: A Primer",
+    "authors": "Clara Greiner, Nina Schwalbe, Susanna Lehtimaki",
+    "summary": "With the Sustainable Development Goals ending in less than five years and drastic cuts to global health funding, pressure to reform global health architecture, governance, and financing has grown. This primer summarizes five texts that set out visions, principles, and concrete proposals for reform: the Lusaka Agenda, the Wellcome Trust's regional discussion papers, the Functions of the Global Health System in a New Era comment, the Gavi Leap, and the Accra Initiative. It takes no position on the proposals and is intended as a simplified cheat sheet for colleagues following these discussions.",
+    "source": "Spark Street Advisors primer",
+    "url": "/assets/docs/reimagining-global-health-architecture-primer.pdf",
+    "year": 2025,
+    "topic": "Other"
+  },
+  {
     "slug": "global-health-equity-trump-immunization",
     "category": "journal",
     "title": "Global Health Equity Considerations of Political Decisions: Trump, The US, and Immunization",
@@ -496,23 +507,34 @@
   {
     "slug": "hpv-vaccination-out-of-school",
     "category": "report",
-    "title": "HPV Vaccination in Out-of-school Context",
+    "title": "Inequitable by design: A critical review of national HPV vaccination programmes and their approaches to out-of-school girls",
     "authors": "Spark Street Advisors",
-    "summary": "HPV vaccination programs worldwide have primarily deployed school-based delivery strategies, with very little effort to reach girls who are temporarily or permanently out of school or beyond school age. This global synthesis reviews non-school delivery strategies in low- and middle-income countries for girls aged 9-19, and, with Ethiopia as a frontrunner country, develops an assessment tool to identify entry points, partners, and new approaches for reaching out-of-school girls with HPV vaccinations.",
-    "source": "Spark Street Advisors global review, assessment tool, and Ethiopia report",
+    "summary": "Most national HPV vaccination programmes rely on school-based delivery, which excludes girls who are temporarily or permanently out of school or beyond school age. This critical review of 23 studies on non-school delivery strategies for girls aged 9-19 in low- and middle-income countries finds very little evidence on coverage, outcomes, or effective approaches for reaching out-of-school girls. It identifies multisectoral collaboration, community health workers, and targeted communication as promising strategies, and calls for delivery approaches designed specifically for these girls.",
+    "source": "Spark Street Advisors global review",
     "url": "/assets/docs/hpv-global-review.pdf",
+    "year": 2025,
+    "topic": "Immunization and Maternal Health;Mental and Adolescent Health"
+  },
+  {
+    "slug": "hpv-ethiopia-country-report",
+    "category": "report",
+    "title": "Ethiopia: HPV Vaccination in Out-of-school Context: Barriers and Potential Strategies to Enhance Access",
+    "authors": "Pathfinder Ethiopia, Spark Street Advisors, Acasus, Social Impact",
+    "summary": "School-based HPV vaccination in Ethiopia misses a large share of eligible girls. The February 2024 campaign alone missed an estimated 600,000 girls who were out of school. Drawing on a literature review and interviews with 19 organizations, this country report identifies the barriers to reaching out-of-school girls. It also sets out strategies to complement school delivery: integrated health services, community outreach through health extension workers, awareness-raising, and stronger coordination led by the Ministry of Health. It is a companion to Spark Street's global review and assessment tool.",
+    "source": "Spark Street Advisors country report",
+    "url": "/assets/docs/hpv-ethiopia-country-report.pdf",
     "year": 2025,
     "topic": "Immunization and Maternal Health;Mental and Adolescent Health"
   },
   {
     "slug": "hpv-assessment-tool",
     "category": "report",
-    "title": "HPV Vaccination in Out-of-school Context: Assessment Tool",
+    "title": "Potential Opportunities to Increase HPV Coverage by Reaching Adolescent Girls beyond Current In-School Focus: A Country Assessment Tool",
     "authors": "Spark Street Advisors",
-    "summary": "Companion tool to Spark Street's global review of HPV vaccination strategies for out-of-school girls. Developed with the Bill & Melinda Gates Foundation, Pathfinder, Acasus, and Social Impact, this assessment tool provides a standardized approach to identify entry points, partners, and new approaches for reaching out-of-school girls aged 9-19 with HPV vaccinations. Used for a country assessment in Ethiopia.",
+    "summary": "Companion tool to Spark Street's global review of HPV vaccination strategies for out-of-school girls. Funded by the Bill & Melinda Gates Foundation and developed with Pathfinder Ethiopia, Acasus, and Social Impact, this assessment tool provides a standardized approach to identify entry points, partners, and new approaches for reaching out-of-school girls with HPV vaccination, focusing on girls aged 9-14. It was developed through a practice run in Ethiopia to inform the Ministry of Health and other partners on co-delivery opportunities.",
     "source": "Spark Street Advisors assessment tool",
     "url": "/assets/docs/hpv-assessment-tool.pdf",
-    "year": 2025,
+    "year": 2024,
     "topic": "Immunization and Maternal Health;Mental and Adolescent Health"
   },
   {

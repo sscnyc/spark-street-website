@@ -4,3 +4,5 @@
 /reports            /publications/            301
 /pandemic-agreement /publications/            301
 /blog               https://ninaschwalbe.substack.com   301
+/policies/*         /                         301!
+/policies           /                         301!

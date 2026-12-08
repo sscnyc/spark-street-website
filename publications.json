@@ -107,7 +107,7 @@
     "source": "STAT News 2025",
     "url": "https://www.statnews.com/2025/07/28/new-york-city-mayor-race-andrew-cuomo-covid-vaccine-rollout-study/",
     "year": 2025,
-    "topic": "Pandemic Treaty and COVID 19;Immunization"
+    "topic": "Immunization;Pandemic Treaty and COVID 19"
   },
   {
     "slug": "why-we-need-pandemic-treaty-now",
@@ -140,7 +140,7 @@
     "source": "Brookings Institution 2025",
     "url": "https://www.brookings.edu/articles/an-impact-hub-approach-to-transforming-global-maternal-health-outcomes-by-2030/",
     "year": 2025,
-    "topic": "Maternal, Child, and Adolescent Health;Gender and Equity"
+    "topic": "Gender and Equity;Maternal, Child, and Adolescent Health"
   },
   {
     "slug": "mpox-neglect-dangerous-virus",
@@ -195,7 +195,7 @@
     "source": "Journal of Urban Health 2024",
     "url": "https://link.springer.com/article/10.1007/s11524-024-00853-z",
     "year": 2024,
-    "topic": "Pandemic Treaty and COVID 19;Immunization"
+    "topic": "Immunization;Pandemic Treaty and COVID 19"
   },
   {
     "slug": "governance-provisions-who-draft",
@@ -371,7 +371,7 @@
     "source": "Vaccine X 2022",
     "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9535879/",
     "year": 2022,
-    "topic": "Pandemic Treaty and COVID 19;Immunization"
+    "topic": "Immunization;Pandemic Treaty and COVID 19"
   },
   {
     "slug": "increasing-efficiency-vaccine-production",
@@ -591,7 +591,7 @@
     "source": "Spark Street Advisors global review",
     "url": "/assets/docs/hpv-global-review.pdf",
     "year": 2025,
-    "topic": "Immunization;Maternal, Child, and Adolescent Health;Gender and Equity"
+    "topic": "Gender and Equity;Immunization;Maternal, Child, and Adolescent Health"
   },
   {
     "slug": "hpv-ethiopia-country-report",
@@ -602,7 +602,7 @@
     "source": "Spark Street Advisors country report",
     "url": "/assets/docs/hpv-ethiopia-country-report.pdf",
     "year": 2025,
-    "topic": "Immunization;Maternal, Child, and Adolescent Health;Gender and Equity"
+    "topic": "Gender and Equity;Immunization;Maternal, Child, and Adolescent Health"
   },
   {
     "slug": "hpv-assessment-tool",
@@ -613,7 +613,7 @@
     "source": "Spark Street Advisors assessment tool",
     "url": "/assets/docs/hpv-assessment-tool.pdf",
     "year": 2024,
-    "topic": "Immunization;Maternal, Child, and Adolescent Health;Gender and Equity"
+    "topic": "Gender and Equity;Immunization;Maternal, Child, and Adolescent Health"
   },
   {
     "slug": "who-tb-vaccines-framework",

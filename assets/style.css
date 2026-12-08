@@ -559,3 +559,5 @@ footer{
 .client-also p:last-child{color:var(--ink-soft);font-size:15px;margin:0;}
 @media(max-width:860px){.client-grid{grid-template-columns:repeat(2,1fr);}}
 @media(max-width:520px){.client-tile{height:104px;padding:16px;}}
+
+.topic-tag{margin-right:6px;}
